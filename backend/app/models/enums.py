@@ -1,0 +1,89 @@
+from enum import Enum
+
+
+class UserRole(str, Enum):
+    ADMIN = "ADMIN"
+    TEACHER = "TEACHER"
+    STUDENT = "STUDENT"
+
+
+class MembershipRole(str, Enum):
+    LEAD = "LEAD"
+    INSTRUCTOR = "INSTRUCTOR"
+
+
+class EnrollmentStatus(str, Enum):
+    ACTIVE = "ACTIVE"
+    INACTIVE = "INACTIVE"
+
+
+class CourseStatus(str, Enum):
+    ACTIVE = "ACTIVE"
+    ARCHIVED = "ARCHIVED"
+
+
+class ExamStatus(str, Enum):
+    DRAFT = "DRAFT"
+    PUBLISHED = "PUBLISHED"
+    CLOSED = "CLOSED"
+
+
+class AssignmentPolicy(str, Enum):
+    SELECTED = "SELECTED"
+    ALL_ENROLLED = "ALL_ENROLLED"
+
+
+class AttemptStatus(str, Enum):
+    IN_PROGRESS = "IN_PROGRESS"
+    SUBMITTED = "SUBMITTED"
+    EXPIRED = "EXPIRED"
+
+
+class ReviewStatus(str, Enum):
+    PENDING = "PENDING"
+    REVIEWED_NO_ISSUE = "REVIEWED_NO_ISSUE"
+    REVIEWED_NEEDS_FOLLOW_UP = "REVIEWED_NEEDS_FOLLOW_UP"
+    CONFIRMED_VIOLATION = "CONFIRMED_VIOLATION"
+
+
+class EvidenceQuality(str, Enum):
+    SUFFICIENT = "SUFFICIENT"
+    INSUFFICIENT = "INSUFFICIENT"
+    INCOMPLETE = "INCOMPLETE"
+
+
+class ScoringStatus(str, Enum):
+    NOT_TRAINED = "NOT_TRAINED"
+    SUCCESS = "SUCCESS"
+    INSUFFICIENT_DATA = "INSUFFICIENT_DATA"
+    FAILED = "FAILED"
+
+
+class DataOrigin(str, Enum):
+    DEMO_SYNTHETIC = "DEMO_SYNTHETIC"
+    MOCK_CONSENTED_MIXED = "MOCK_CONSENTED_MIXED"
+
+
+class ClassifierName(str, Enum):
+    RF = "RF"
+    SVM = "SVM"
+
+
+class EventType(str, Enum):
+    QUESTION_VIEW = "QUESTION_VIEW"
+    QUESTION_LEAVE = "QUESTION_LEAVE"
+    ANSWER_SELECTED = "ANSWER_SELECTED"
+    ANSWER_CHANGED = "ANSWER_CHANGED"
+    DOCUMENT_HIDDEN = "DOCUMENT_HIDDEN"
+    DOCUMENT_VISIBLE = "DOCUMENT_VISIBLE"
+    WINDOW_BLUR = "WINDOW_BLUR"
+    WINDOW_FOCUS = "WINDOW_FOCUS"
+    IDLE_START = "IDLE_START"
+    IDLE_END = "IDLE_END"
+    COPY_EVENT = "COPY_EVENT"
+    PASTE_EVENT = "PASTE_EVENT"
+    AUTOSAVE_RETRY = "AUTOSAVE_RETRY"
+    CONNECTIVITY_CHANGE = "CONNECTIVITY_CHANGE"
+    SUBMIT_CLICK = "SUBMIT_CLICK"
+    HEARTBEAT = "HEARTBEAT"
+    SESSION_RESUME = "SESSION_RESUME"
